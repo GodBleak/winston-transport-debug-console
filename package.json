@@ -1,0 +1,58 @@
+{
+    "name": "winston-transport-debug-console",
+    "version": "1.0.0",
+    "description": "A Winston transport that makes logs visible in inspector clients (like VS Code’s Debug Console) with support for fully inspectable objects.",
+    "keywords": [
+        "winston",
+        "winston-transport",
+        "logger",
+        "logging",
+        "console",
+        "debug",
+        "debug-console",
+        "inspector",
+        "inspector-console",
+        "node-inspector",
+        "devtools",
+        "vscode",
+        "vscode-debug",
+        "expandable",
+        "inspectable",
+        "object-inspection"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://gitlab.godbleak.dev/godbleak/winston-transport-debug-console.git"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    },
+    "license": "MIT",
+    "author": {
+        "name": "GodBleak",
+        "email": "hello@godbleak.dev",
+        "url": "https://gitlab.godbleak.dev"
+    },
+    "type": "module",
+    "main": "dist/index.js",
+    "scripts": {
+        "test": "jest",
+        "dev": "tsx src/index.ts"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.35.0",
+        "@types/node": "^24.3.1",
+        "eslint": "^9.35.0",
+        "eslint-config-prettier": "^10.1.8",
+        "globals": "^16.4.0",
+        "jiti": "^2.5.1",
+        "prettier": "^3.6.2",
+        "tsx": "^4.20.5",
+        "typescript": "^5.9.2",
+        "typescript-eslint": "^8.43.0",
+        "winston": "^3.17.0"
+    },
+    "dependencies": {
+        "winston-transport": "^4.9.0"
+    }
+}
