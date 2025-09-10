@@ -15,7 +15,7 @@
 
 ## Why?
 
-By default, Winston writes to `stdout`/`stderr`. When debugging in a Node inspector client (like VS Code's Debug Console) those logs either won't make it to the debug console, or you must use some other method to capture them (like `"outputCapture": "std"` in VS Code), even then, they'll appear as plain strings in the **Debug Console** — Yow will not get object inspection.
+By default, Winston writes to `stdout`/`stderr`. When debugging in a Node inspector client (like VS Code's Debug Console) those logs either won't make it to the debug console, or you must use some other method to capture them (like `"outputCapture": "std"` in VS Code), even then, they'll appear as plain strings in the **Debug Console** — You will not get object inspection.
 
 This transport uses Node’s [`inspector.console`](https://nodejs.org/api/inspector.html#inspectorconsole) API (based on the Chrome DevTools Protocol) to send logs directly to the inspector. The result:
 
