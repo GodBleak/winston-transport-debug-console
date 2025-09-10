@@ -1,6 +1,6 @@
 {
     "name": "winston-transport-debug-console",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "description": "A Winston transport that makes logs visible in inspector clients (like VS Code’s Debug Console) with support for fully inspectable objects.",
     "keywords": [
         "winston",
@@ -33,6 +33,11 @@
         "email": "hello@godbleak.dev",
         "url": "https://gitlab.godbleak.dev"
     },
+    "files": [
+        "dist",
+        "LICENSE",
+        "README.md"
+    ],
     "type": "module",
     "main": "dist/index.js",
     "scripts": {
