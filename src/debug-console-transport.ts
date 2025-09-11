@@ -9,7 +9,7 @@ export interface DebugConsoleOptions extends TransportStreamOptions {
      */
     levelMap?: LevelMap | { [level: string]: InspectorConsoleMethods }
     /**
-     * Whether to the `info` object as the last argument to the console method.
+     * Whether to log the `info` object as the last argument to the console method.
      */
     logInfo?: boolean
 }
